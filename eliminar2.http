@@ -1,0 +1,6 @@
+@eliminar2_HostAddress = http://localhost:5050
+
+GET {{eliminar2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

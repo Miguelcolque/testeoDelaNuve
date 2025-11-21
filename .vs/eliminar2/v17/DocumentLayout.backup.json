@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E45607BB-C8CA-4F20-8D2E-06EC38F74988}|eliminar2.csproj|d:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\controllers\\usuasrioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E45607BB-C8CA-4F20-8D2E-06EC38F74988}|eliminar2.csproj|solutionrelative:controllers\\usuasrioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E45607BB-C8CA-4F20-8D2E-06EC38F74988}|eliminar2.csproj|d:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\entidades\\usuasrio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E45607BB-C8CA-4F20-8D2E-06EC38F74988}|eliminar2.csproj|solutionrelative:entidades\\usuasrio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E45607BB-C8CA-4F20-8D2E-06EC38F74988}|eliminar2.csproj|d:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E45607BB-C8CA-4F20-8D2E-06EC38F74988}|eliminar2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "usuasriosController.cs",
+              "DocumentMoniker": "D:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\Controllers\\usuasriosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\usuasriosController.cs",
+              "ToolTip": "D:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\Controllers\\usuasriosController.cs",
+              "RelativeToolTip": "Controllers\\usuasriosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T13:17:48.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "usuasrio.cs",
+              "DocumentMoniker": "D:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\entidades\\usuasrio.cs",
+              "RelativeDocumentMoniker": "entidades\\usuasrio.cs",
+              "ToolTip": "D:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\entidades\\usuasrio.cs",
+              "RelativeToolTip": "entidades\\usuasrio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T13:15:48.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\universidad abanse\\programacion web 2\\baquent\\eliminar2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T13:12:09.043Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
